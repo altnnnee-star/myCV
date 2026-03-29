@@ -147,6 +147,10 @@ body{
   .contant h3{
         margin-top: 2vw;
     }
+    .navbar a{
+    font-size: 2.7vw;
+    padding: 0vw 2vw;
+    }
 }
 @media (max-width: 768px){
   .contant h3{
